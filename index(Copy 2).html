@@ -1,0 +1,109 @@
+"use client";
+
+import Link from "next/link";
+
+
+export default function Login(){
+
+return(
+
+<main className="
+min-h-screen
+bg-black
+text-white
+flex
+items-center
+justify-center
+px-6
+">
+
+
+<div className="
+max-w-md
+w-full
+bg-white/5
+border
+border-blue-500/30
+rounded-3xl
+p-8
+">
+
+
+<h1 className="
+text-3xl
+font-bold
+text-center
+">
+
+Welcome Back
+
+</h1>
+
+
+
+<div className="
+space-y-4
+mt-8
+">
+
+
+<input 
+className="input"
+placeholder="Phone Number or Email"
+/>
+
+
+<input
+className="input"
+type="password"
+placeholder="Password"
+/>
+
+
+
+<button className="
+w-full
+bg-blue-600
+py-3
+rounded-xl
+font-bold
+">
+
+Login
+
+</button>
+
+
+</div>
+
+
+
+<p className="
+text-center
+text-gray-400
+mt-6
+">
+
+No account?
+
+<Link
+href="/register"
+className="text-blue-500 ml-2"
+>
+
+Register
+
+</Link>
+
+
+</p>
+
+
+</div>
+
+
+</main>
+
+)
+
+}
